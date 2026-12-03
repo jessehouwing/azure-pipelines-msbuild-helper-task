@@ -7,13 +7,13 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'actions/dependency-review-action@v5.0.1'
         - 'jessehouwing/actions-dependency-submission@v2.0.2'
-        - 'step-security/harden-runner@v2.23.0'
+        - 'step-security/harden-runner@v2.24.0'
     '.github/workflows/ci.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-node@v7.1.0'
         - 'actions/setup-python@v7.1.0'
         - 'codecov/codecov-action@v7.1.1'
-        - 'step-security/harden-runner@v2.23.0'
+        - 'step-security/harden-runner@v2.24.0'
     '.github/workflows/release.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/download-artifact@v8.0.2'
@@ -22,12 +22,12 @@ workflows:
         - 'azure/login@v3.1.0'
         - 'jessehouwing/azdo-marketplace@v6.4.1'
         - 'softprops/action-gh-release@v3.0.4'
-        - 'step-security/harden-runner@v2.23.0'
+        - 'step-security/harden-runner@v2.24.0'
     '.github/workflows/zizmor.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-python@v7.1.0'
         - 'github/codeql-action@v4.39.4'
-        - 'step-security/harden-runner@v2.23.0'
+        - 'step-security/harden-runner@v2.24.0'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
@@ -96,8 +96,8 @@ dependencies:
         commit: 'sha1-8a0cd651e5b2365bd640854a3fa5dfc70e4875f3'
         owner_id: 2242
         repo_id: 204253808
-    'step-security/harden-runner@v2.23.0':
-        ref: 'v2.23.0'
-        commit: 'sha1-aebdcf6156ab6691adf63218240e476564a1ed4c'
+    'step-security/harden-runner@v2.24.0':
+        ref: 'v2.24.0'
+        commit: 'sha1-a0aec960f8e7f7f2a0335a089fb53d28a4bedeab'
         owner_id: 88700172
         repo_id: 422287306
